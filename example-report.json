@@ -1,0 +1,71 @@
+{
+  "profile": {
+    "name": "Example internal spoken-word QC (not a platform specification)",
+    "bounds": {
+      "integrated_lufs": [
+        -24,
+        -14
+      ],
+      "true_peak_dbtp": [
+        null,
+        -1
+      ],
+      "sample_peak_dbfs": [
+        null,
+        -1
+      ],
+      "duration_s": [
+        1,
+        null
+      ]
+    },
+    "allowed": {
+      "sample_rate_hz": [
+        44100,
+        48000
+      ],
+      "channels": [
+        1,
+        2
+      ]
+    }
+  },
+  "results": [
+    {
+      "file": "test-pass.wav",
+      "status": "PASS",
+      "issues": [],
+      "duration_s": 3.0,
+      "codec": "pcm_s16le",
+      "sample_rate_hz": 48000,
+      "channels": 1,
+      "bit_rate_bps": 768000.0,
+      "integrated_lufs": -15.05,
+      "true_peak_dbtp": -12.06,
+      "rms_dbfs": -15.073779,
+      "sample_peak_dbfs": -12.063229,
+      "silence_events": 0,
+      "silence_total_s": 0
+    },
+    {
+      "file": "test-silence.wav",
+      "status": "FAIL",
+      "issues": [
+        "integrated_lufs: unavailable",
+        "true_peak_dbtp: unavailable",
+        "sample_peak_dbfs: unavailable"
+      ],
+      "duration_s": 3.0,
+      "codec": "pcm_s16le",
+      "sample_rate_hz": 48000,
+      "channels": 1,
+      "bit_rate_bps": 768000.0,
+      "integrated_lufs": null,
+      "true_peak_dbtp": null,
+      "rms_dbfs": null,
+      "sample_peak_dbfs": null,
+      "silence_events": 1,
+      "silence_total_s": 3.0
+    }
+  ]
+}

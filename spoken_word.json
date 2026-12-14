@@ -1,0 +1,13 @@
+{
+  "name": "Example internal spoken-word QC (not a platform specification)",
+  "bounds": {
+    "integrated_lufs": [-24, -14],
+    "true_peak_dbtp": [null, -1],
+    "sample_peak_dbfs": [null, -1],
+    "duration_s": [1, null]
+  },
+  "allowed": {
+    "sample_rate_hz": [44100, 48000],
+    "channels": [1, 2]
+  }
+}
